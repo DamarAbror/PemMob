@@ -6,8 +6,8 @@
       "username": "Kyuu",
       "password": "Kyuu",
       "role": "user",
-      "pushToken": "fallback-token-android-1795603813782",
-      "pushTokenUpdatedAt": "2026-11-25T10:50:13.944Z"
+      "pushToken": "fallback-token-android-1796205049853",
+      "pushTokenUpdatedAt": "2026-12-02T09:50:50.627Z"
     },
     {
       "id": "1795602039956",
@@ -76,20 +76,6 @@
       "memberLocations": {}
     },
     {
-      "id": "1795602944760",
-      "title": "test",
-      "course": "test",
-      "deadline": "2026-11-25",
-      "completed": false,
-      "description": "Tidak ada catatan detail tambahan.",
-      "imageUri": null,
-      "sensorMeta": null,
-      "ownerUsername": "Kyuu",
-      "ownerFullName": "Damar Ghulamul Abror",
-      "sharedWith": [],
-      "memberLocations": {}
-    },
-    {
       "id": "1795602805299",
       "title": "Notifikasi",
       "course": "Pemmob",
@@ -110,8 +96,8 @@
     {
       "userId": "1795601700549",
       "username": "Kyuu",
-      "pushToken": "fallback-token-android-1795603813782",
-      "updatedAt": "2026-11-25T10:50:13.944Z"
+      "pushToken": "fallback-token-android-1796205049853",
+      "updatedAt": "2026-12-02T09:50:50.627Z"
     },
     {
       "userId": "1795602787823",
