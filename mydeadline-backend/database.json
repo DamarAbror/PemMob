@@ -6,8 +6,8 @@
       "username": "Kyuu",
       "password": "Kyuu",
       "role": "user",
-      "pushToken": "fallback-token-android-1796205049853",
-      "pushTokenUpdatedAt": "2026-12-02T09:50:50.627Z"
+      "pushToken": "fallback-token-android-1796812438258",
+      "pushTokenUpdatedAt": "2026-12-09T10:50:59.912Z"
     },
     {
       "id": "1795602039956",
@@ -90,14 +90,62 @@
         "Lou"
       ],
       "memberLocations": {}
+    },
+    {
+      "id": "1795602805299",
+      "title": "Notifikasi",
+      "course": "Pemmob",
+      "deadline": "2026-11-25",
+      "completed": false,
+      "description": "Tidak ada catatan detail tambahan.",
+      "imageUri": null,
+      "sensorMeta": null,
+      "ownerUsername": "Kyuu",
+      "ownerFullName": "Damar Ghulamul Abror",
+      "sharedWith": [
+        "Lou"
+      ],
+      "memberLocations": {}
+    },
+    {
+      "id": "1795602805299",
+      "title": "Notifikasi",
+      "course": "Pemmob",
+      "deadline": "2026-11-25",
+      "completed": false,
+      "description": "Tidak ada catatan detail tambahan.",
+      "imageUri": null,
+      "sensorMeta": null,
+      "ownerUsername": "Kyuu",
+      "ownerFullName": "Damar Ghulamul Abror",
+      "sharedWith": [
+        "Lou"
+      ],
+      "memberLocations": {}
+    },
+    {
+      "id": "1795602805299",
+      "title": "Notifikasi",
+      "course": "Pemmob",
+      "deadline": "2026-11-25",
+      "completed": false,
+      "description": "Tidak ada catatan detail tambahan.",
+      "imageUri": null,
+      "sensorMeta": null,
+      "ownerUsername": "Kyuu",
+      "ownerFullName": "Damar Ghulamul Abror",
+      "sharedWith": [
+        "Lou"
+      ],
+      "memberLocations": {}
     }
   ],
   "pushTokens": [
     {
       "userId": "1795601700549",
       "username": "Kyuu",
-      "pushToken": "fallback-token-android-1796205049853",
-      "updatedAt": "2026-12-02T09:50:50.627Z"
+      "pushToken": "fallback-token-android-1796812438258",
+      "updatedAt": "2026-12-09T10:50:59.912Z"
     },
     {
       "userId": "1795602787823",
