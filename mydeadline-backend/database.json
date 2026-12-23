@@ -4,10 +4,11 @@
       "id": "1795601700549",
       "fullName": "Damar Ghulamul Abror",
       "username": "Kyuu",
-      "password": "Kyuu",
       "role": "user",
       "pushToken": "fallback-token-android-1796812438258",
-      "pushTokenUpdatedAt": "2026-12-09T10:50:59.912Z"
+      "pushTokenUpdatedAt": "2026-12-09T10:50:59.912Z",
+      "token": "token-Kyuu",
+      "passwordHash": "scrypt$d4028071f441e903c46ba8dec8e5c62e$0b90bedf0edc0d111280159c3507cbf4be44059693982769a001e7bbf40060d2412ec6313cc6fde31d3ba36c6cba93c82274993d5b7e4106cb9128b18dc8f1fa"
     },
     {
       "id": "1795602039956",
@@ -48,6 +49,25 @@
   ],
   "tasks": [
     {
+      "id": "1798003522218",
+      "classroomId": "1797999950542",
+      "classroomName": "Kelas K",
+      "course": "Pemrograman Web",
+      "title": "UAP",
+      "deadline": "2026-12-29",
+      "completed": false,
+      "description": "Tidak ada catatan detail tambahan.",
+      "imageUri": null,
+      "sensorMeta": null,
+      "ownerUsername": "Kyuu",
+      "ownerFullName": "Damar Ghulamul Abror",
+      "sharedWith": [
+        "yua"
+      ],
+      "memberLocations": {},
+      "updatedAt": "2026-12-23T06:53:05.689Z"
+    },
+    {
       "id": "1795604001438",
       "title": "H",
       "course": "H",
@@ -74,78 +94,14 @@
       "ownerFullName": "Lou",
       "sharedWith": [],
       "memberLocations": {}
-    },
-    {
-      "id": "1795602805299",
-      "title": "Notifikasi",
-      "course": "Pemmob",
-      "deadline": "2026-11-25",
-      "completed": false,
-      "description": "Tidak ada catatan detail tambahan.",
-      "imageUri": null,
-      "sensorMeta": null,
-      "ownerUsername": "Kyuu",
-      "ownerFullName": "Damar Ghulamul Abror",
-      "sharedWith": [
-        "Lou"
-      ],
-      "memberLocations": {}
-    },
-    {
-      "id": "1795602805299",
-      "title": "Notifikasi",
-      "course": "Pemmob",
-      "deadline": "2026-11-25",
-      "completed": false,
-      "description": "Tidak ada catatan detail tambahan.",
-      "imageUri": null,
-      "sensorMeta": null,
-      "ownerUsername": "Kyuu",
-      "ownerFullName": "Damar Ghulamul Abror",
-      "sharedWith": [
-        "Lou"
-      ],
-      "memberLocations": {}
-    },
-    {
-      "id": "1795602805299",
-      "title": "Notifikasi",
-      "course": "Pemmob",
-      "deadline": "2026-11-25",
-      "completed": false,
-      "description": "Tidak ada catatan detail tambahan.",
-      "imageUri": null,
-      "sensorMeta": null,
-      "ownerUsername": "Kyuu",
-      "ownerFullName": "Damar Ghulamul Abror",
-      "sharedWith": [
-        "Lou"
-      ],
-      "memberLocations": {}
-    },
-    {
-      "id": "1795602805299",
-      "title": "Notifikasi",
-      "course": "Pemmob",
-      "deadline": "2026-11-25",
-      "completed": false,
-      "description": "Tidak ada catatan detail tambahan.",
-      "imageUri": null,
-      "sensorMeta": null,
-      "ownerUsername": "Kyuu",
-      "ownerFullName": "Damar Ghulamul Abror",
-      "sharedWith": [
-        "Lou"
-      ],
-      "memberLocations": {}
     }
   ],
   "pushTokens": [
     {
       "userId": "1795601700549",
       "username": "Kyuu",
-      "pushToken": "fallback-token-android-1796812438258",
-      "updatedAt": "2026-12-09T10:50:59.912Z"
+      "pushToken": "fallback-token-android-1798008967997",
+      "updatedAt": "2026-12-23T06:56:08.780Z"
     },
     {
       "userId": "1795602787823",
@@ -158,6 +114,28 @@
       "username": "us",
       "pushToken": "fallback-token-android-1795603980176",
       "updatedAt": "2026-11-25T10:53:21.517Z"
+    }
+  ],
+  "classrooms": [
+    {
+      "id": "1797999950542",
+      "name": "Kelas K",
+      "course": "Pemrograman Web",
+      "inviteCode": "PEMR-73FE",
+      "ownerUsername": "Kyuu",
+      "members": [
+        "Kyuu",
+        "yua"
+      ],
+      "createdAt": "2026-12-23T04:25:50.542Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "0feb0235a78ba3084e16cd621f9b52f58633119b1f48c7e64c0be28c0c763237",
+      "username": "kyuu",
+      "createdAt": "2026-12-23T06:56:08.650Z",
+      "expiresAt": 1798613768650
     }
   ]
 }
